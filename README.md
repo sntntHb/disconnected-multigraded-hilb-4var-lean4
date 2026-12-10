@@ -1,5 +1,7 @@
 # Resolution of Problem XXXIV (`ARXM-30168`): 4-Variable Disconnected Multigraded Hilbert Scheme with Eventually Constant Hilbert Function
 
+[![unsolved-science PR #4895](https://img.shields.io/badge/unsolved--science-PR%20%234895-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4895)
+
 This repository contains a complete, machine-verified resolution of **Problem XXXIV (#34)** from:
 
 > Joachim Jelisiejew, *"Open problems in deformations of Artinian algebras, Hilbert schemes and around"*, `arXiv:2307.08777v2` (2023; updated 2026), Section 5.1 (*Multigraded Hilbert schemes*).
