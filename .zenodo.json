@@ -1,0 +1,28 @@
+{
+  "title": "Resolution of Problem XXXIV (ARXM-30168): 4-Variable Disconnected Multigraded Hilbert Scheme with Eventually Constant Hilbert Function",
+  "description": "Pure Lean 4 (Init-only) resolution of Jelisiejew Problem XXXIV (ARXM-30168): 4-variable disconnected multigraded Hilbert scheme Hilb_S^h ~= Spec(Z) U Spec(Z) with eventually constant Hilbert function",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2307.08777",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2608.07704",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
